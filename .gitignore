@@ -1,0 +1,21 @@
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Quarto internal cache
+.quarto/
+_freeze/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Optional: local data files
+data/raw/
+data/private/

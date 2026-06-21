@@ -1,0 +1,254 @@
+[
+  {
+    "objectID": "r-lab/overdispersion-count-data.html",
+    "href": "r-lab/overdispersion-count-data.html",
+    "title": "Overdispersion in environmental count data",
+    "section": "",
+    "text": "Why do Poisson models often fail with environmental count data?"
+  },
+  {
+    "objectID": "r-lab/overdispersion-count-data.html#question",
+    "href": "r-lab/overdispersion-count-data.html#question",
+    "title": "Overdispersion in environmental count data",
+    "section": "",
+    "text": "Why do Poisson models often fail with environmental count data?"
+  },
+  {
+    "objectID": "r-lab/overdispersion-count-data.html#short-answer",
+    "href": "r-lab/overdispersion-count-data.html#short-answer",
+    "title": "Overdispersion in environmental count data",
+    "section": "Short answer",
+    "text": "Short answer\nPoisson models assume that the mean and variance are approximately equal. In real environmental datasets, the variance is often much larger than the mean. This is called overdispersion."
+  },
+  {
+    "objectID": "r-lab/overdispersion-count-data.html#simple-example",
+    "href": "r-lab/overdispersion-count-data.html#simple-example",
+    "title": "Overdispersion in environmental count data",
+    "section": "Simple example",
+    "text": "Simple example\n\ncounts &lt;- c(0, 1, 2, 3, 5, 8, 13, 21, 34)\n\nmean(counts)\n\n[1] 9.666667\n\nvar(counts)\n\n[1] 128.5"
+  },
+  {
+    "objectID": "r-lab/overdispersion-count-data.html#interpretation",
+    "href": "r-lab/overdispersion-count-data.html#interpretation",
+    "title": "Overdispersion in environmental count data",
+    "section": "Interpretation",
+    "text": "Interpretation\nIf the variance is much larger than the mean, a basic Poisson model may underestimate uncertainty. In that case, a negative binomial model is often more appropriate."
+  },
+  {
+    "objectID": "r-lab/overdispersion-count-data.html#why-this-matters",
+    "href": "r-lab/overdispersion-count-data.html#why-this-matters",
+    "title": "Overdispersion in environmental count data",
+    "section": "Why this matters",
+    "text": "Why this matters\nEnvironmental count data often include clustering, missing drivers, spatial heterogeneity, reporting bias, and temporal variation. These patterns can make simple count models too optimistic."
+  },
+  {
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Selected projects in ecosystem restoration, environmental compliance, climate-health, and nature-based solutions."
+  },
+  {
+    "objectID": "projects/index.html#projects",
+    "href": "projects/index.html#projects",
+    "title": "Projects",
+    "section": "Projects",
+    "text": "Projects\n\nBalloch Castle Country Park nature trail proposal\nAral Sea restoration and health-risk thinking\nLyme disease ecological and reporting analysis\nFood waste to animal feed circular economy concept"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sultan Ashibekov",
+    "section": "",
+    "text": "I write about ecosystem restoration, climate-health risk, nature finance, circular industry transitions, and environmental data analysis — with a focus on Central Asia and emerging markets.\n\n\n\nEcosystem restoration and nature-based solutions\nClimate-health and environmental risk\nNature finance and carbon projects\nCircular economy and cleaner industry\nR statistics for environmental analysis\n\n\n\n\n\nTree planting is not ecosystem restoration\nAral Sea afforestation: restoration success or ecological gamble?\nOverdispersion in environmental count data\n\n\n\n\nEmail: s.ashibekov@gmail.com\nLinkedIn: https://www.linkedin.com/in/sultan-ashibekov/\nGitHub: https://github.com/Sultan-environmentalist"
+  },
+  {
+    "objectID": "index.html#environmental-systems-ecosystem-restoration-climate-health-and-nature-based-solutions",
+    "href": "index.html#environmental-systems-ecosystem-restoration-climate-health-and-nature-based-solutions",
+    "title": "Sultan Ashibekov",
+    "section": "",
+    "text": "I write about ecosystem restoration, climate-health risk, nature finance, circular industry transitions, and environmental data analysis — with a focus on Central Asia and emerging markets.\n\n\n\nEcosystem restoration and nature-based solutions\nClimate-health and environmental risk\nNature finance and carbon projects\nCircular economy and cleaner industry\nR statistics for environmental analysis\n\n\n\n\n\nTree planting is not ecosystem restoration\nAral Sea afforestation: restoration success or ecological gamble?\nOverdispersion in environmental count data\n\n\n\n\nEmail: s.ashibekov@gmail.com\nLinkedIn: https://www.linkedin.com/in/sultan-ashibekov/\nGitHub: https://github.com/Sultan-environmentalist"
+  },
+  {
+    "objectID": "essays/index.html",
+    "href": "essays/index.html",
+    "title": "Essays",
+    "section": "",
+    "text": "Short essays on ecosystem restoration, nature-based solutions, carbon projects, climate-health, and environmental decision-making."
+  },
+  {
+    "objectID": "essays/index.html#essays",
+    "href": "essays/index.html#essays",
+    "title": "Essays",
+    "section": "Essays",
+    "text": "Essays\n\nTree planting is not ecosystem restoration"
+  },
+  {
+    "objectID": "analysis/index.html",
+    "href": "analysis/index.html",
+    "title": "Analysis",
+    "section": "",
+    "text": "Evidence-based analytical articles on environmental systems, restoration, climate-health, and policy."
+  },
+  {
+    "objectID": "analysis/index.html#analysis",
+    "href": "analysis/index.html#analysis",
+    "title": "Analysis",
+    "section": "Analysis",
+    "text": "Analysis\n\nAral Sea afforestation: restoration success or ecological gamble?"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I am Sultan Ashibekov, an environmental specialist and MSc student in Ecology, Climate Change and Health at UCL.\nMy work focuses on ecosystem restoration, nature-based solutions, climate-health risk, environmental compliance, nature finance, and circular industry transitions, with a focus on Central Asia and emerging markets.\nThis website is where I publish essays, analytical articles, R/statistics notes, and selected environmental projects."
+  },
+  {
+    "objectID": "analysis/aral-sea-afforestation.html",
+    "href": "analysis/aral-sea-afforestation.html",
+    "title": "Aral Sea afforestation: restoration success or ecological gamble?",
+    "section": "",
+    "text": "Afforestation on the dried bed of the Aral Sea should not be presented as simple ecosystem restoration. It is better understood as a risk-management intervention with ecological, hydrological, social, and health trade-offs."
+  },
+  {
+    "objectID": "analysis/aral-sea-afforestation.html#main-claim",
+    "href": "analysis/aral-sea-afforestation.html#main-claim",
+    "title": "Aral Sea afforestation: restoration success or ecological gamble?",
+    "section": "",
+    "text": "Afforestation on the dried bed of the Aral Sea should not be presented as simple ecosystem restoration. It is better understood as a risk-management intervention with ecological, hydrological, social, and health trade-offs."
+  },
+  {
+    "objectID": "analysis/aral-sea-afforestation.html#why-this-matters",
+    "href": "analysis/aral-sea-afforestation.html#why-this-matters",
+    "title": "Aral Sea afforestation: restoration success or ecological gamble?",
+    "section": "Why this matters",
+    "text": "Why this matters\nThe Aral Sea crisis is not only an environmental story. It is also a public health, land degradation, dust exposure, biodiversity, and governance issue."
+  },
+  {
+    "objectID": "analysis/aral-sea-afforestation.html#key-questions",
+    "href": "analysis/aral-sea-afforestation.html#key-questions",
+    "title": "Aral Sea afforestation: restoration success or ecological gamble?",
+    "section": "Key questions",
+    "text": "Key questions\n\nDoes afforestation reduce dust and toxic salt movement?\nWhich species are being planted, and why?\nWhat are the long-term water trade-offs?\nIs biodiversity improving, or is the system becoming simplified?\nWhat health risks are reduced, and what risks could emerge?"
+  },
+  {
+    "objectID": "analysis/aral-sea-afforestation.html#conclusion",
+    "href": "analysis/aral-sea-afforestation.html#conclusion",
+    "title": "Aral Sea afforestation: restoration success or ecological gamble?",
+    "section": "Conclusion",
+    "text": "Conclusion\nThe right question is not only whether trees survive. The better question is whether the intervention improves ecosystem function while reducing long-term risk."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Environmental specialist | Ecosystem restoration | Climate-health | Nature-based solutions | Environmental data analysis"
+  },
+  {
+    "objectID": "cv.html#sultan-ashibekov",
+    "href": "cv.html#sultan-ashibekov",
+    "title": "CV",
+    "section": "",
+    "text": "Environmental specialist | Ecosystem restoration | Climate-health | Nature-based solutions | Environmental data analysis"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\n\nMSc Ecology, Climate Change and Health, University College London\nMSc Ecology, L.N. Gumilyov Eurasian National University"
+  },
+  {
+    "objectID": "cv.html#professional-focus",
+    "href": "cv.html#professional-focus",
+    "title": "CV",
+    "section": "Professional focus",
+    "text": "Professional focus\n\nEnvironmental compliance\nEnvironmental impact assessment\nGreenhouse gas verification and validation\nEcosystem restoration\nNature-based solutions\nClimate-health risk\nCircular economy"
+  },
+  {
+    "objectID": "cv.html#contact",
+    "href": "cv.html#contact",
+    "title": "CV",
+    "section": "Contact",
+    "text": "Contact"
+  },
+  {
+    "objectID": "essays/tree-planting-is-not-restoration.html",
+    "href": "essays/tree-planting-is-not-restoration.html",
+    "title": "Tree planting is not ecosystem restoration",
+    "section": "",
+    "text": "Tree planting can be useful, but it should not be confused with ecosystem restoration. Restoration is about ecological function, resilience, biodiversity, hydrology, soil, and long-term governance — not simply the number of trees planted."
+  },
+  {
+    "objectID": "essays/tree-planting-is-not-restoration.html#main-claim",
+    "href": "essays/tree-planting-is-not-restoration.html#main-claim",
+    "title": "Tree planting is not ecosystem restoration",
+    "section": "",
+    "text": "Tree planting can be useful, but it should not be confused with ecosystem restoration. Restoration is about ecological function, resilience, biodiversity, hydrology, soil, and long-term governance — not simply the number of trees planted."
+  },
+  {
+    "objectID": "essays/tree-planting-is-not-restoration.html#the-common-mistake",
+    "href": "essays/tree-planting-is-not-restoration.html#the-common-mistake",
+    "title": "Tree planting is not ecosystem restoration",
+    "section": "The common mistake",
+    "text": "The common mistake\nMany projects treat tree survival as the main indicator of success."
+  },
+  {
+    "objectID": "essays/tree-planting-is-not-restoration.html#what-is-missing",
+    "href": "essays/tree-planting-is-not-restoration.html#what-is-missing",
+    "title": "Tree planting is not ecosystem restoration",
+    "section": "What is missing",
+    "text": "What is missing\nA restoration project should ask:\n\nIs the ecosystem function improving?\nAre native species recovering?\nIs soil condition improving?\nAre water trade-offs understood?\nAre local communities involved?\nAre long-term risks monitored?"
+  },
+  {
+    "objectID": "essays/tree-planting-is-not-restoration.html#why-it-matters-for-central-asia",
+    "href": "essays/tree-planting-is-not-restoration.html#why-it-matters-for-central-asia",
+    "title": "Tree planting is not ecosystem restoration",
+    "section": "Why it matters for Central Asia",
+    "text": "Why it matters for Central Asia\nCentral Asia faces land degradation, water stress, dust storms, biodiversity loss, and climate-health risks. Poorly designed restoration can look successful in reports while creating hidden ecological or social problems."
+  },
+  {
+    "objectID": "essays/tree-planting-is-not-restoration.html#better-framing",
+    "href": "essays/tree-planting-is-not-restoration.html#better-framing",
+    "title": "Tree planting is not ecosystem restoration",
+    "section": "Better framing",
+    "text": "Better framing\nTree planting is a tool. Ecosystem restoration is a system-level intervention."
+  },
+  {
+    "objectID": "essays/tree-planting-is-not-restoration.html#conclusion",
+    "href": "essays/tree-planting-is-not-restoration.html#conclusion",
+    "title": "Tree planting is not ecosystem restoration",
+    "section": "Conclusion",
+    "text": "Conclusion\nThe question should not be: “How many trees did we plant?”\nThe better question is: “What ecological function did we restore, and what risks did we create or reduce?”"
+  },
+  {
+    "objectID": "kz/index.html",
+    "href": "kz/index.html",
+    "title": "Sultan Ashibekov",
+    "section": "",
+    "text": "Бұл бөлімде мен экожүйелерді қалпына келтіру, табиғатқа негізделген шешімдер, климаттың денсаулыққа әсері және Орталық Азиядағы экологиялық мәселелер туралы жазамын.\nEnglish version: Home"
+  },
+  {
+    "objectID": "kz/index.html#экожүйелер-қалпына-келтіру-климат-және-денсаулық",
+    "href": "kz/index.html#экожүйелер-қалпына-келтіру-климат-және-денсаулық",
+    "title": "Sultan Ashibekov",
+    "section": "",
+    "text": "Бұл бөлімде мен экожүйелерді қалпына келтіру, табиғатқа негізделген шешімдер, климаттың денсаулыққа әсері және Орталық Азиядағы экологиялық мәселелер туралы жазамын.\nEnglish version: Home"
+  },
+  {
+    "objectID": "r-lab/index.html",
+    "href": "r-lab/index.html",
+    "title": "R Lab",
+    "section": "",
+    "text": "Reproducible environmental data analysis, statistics, visualisation, and modelling in R."
+  },
+  {
+    "objectID": "r-lab/index.html#r-lab",
+    "href": "r-lab/index.html#r-lab",
+    "title": "R Lab",
+    "section": "R Lab",
+    "text": "R Lab\n\nOverdispersion in environmental count data"
+  }
+]

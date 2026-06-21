@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Sultan Ashibekov"
+  site-url: "https://sultan.green"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: essays/index.qmd
+        text: Essays
+      - href: analysis/index.qmd
+        text: Analysis
+      - href: r-lab/index.qmd
+        text: R Lab
+      - href: projects/index.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+      - href: cv.qmd
+        text: CV
+    right:
+      - href: kz/index.qmd
+        text: KZ
+      - text: LinkedIn
+        href: "https://www.linkedin.com/in/sultan-ashibekov/"
+      - text: GitHub
+        href: "https://github.com/Sultan-environmentalist/sultan.green.git"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    page-layout: full

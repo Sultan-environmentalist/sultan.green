@@ -1,0 +1,9 @@
+---
+title: "About"
+---
+
+I am Sultan Ashibekov, an environmental specialist and MSc student in Ecology, Climate Change and Health at UCL.
+
+My work focuses on ecosystem restoration, nature-based solutions, climate-health risk, environmental compliance, nature finance, and circular industry transitions, with a focus on Central Asia and emerging markets.
+
+This website is where I publish essays, analytical articles, R/statistics notes, and selected environmental projects.

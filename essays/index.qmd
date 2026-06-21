@@ -1,0 +1,9 @@
+---
+title: "Essays"
+---
+
+Short essays on ecosystem restoration, nature-based solutions, carbon projects, climate-health, and environmental decision-making.
+
+## Essays
+
+- [Tree planting is not ecosystem restoration](tree-planting-is-not-restoration.qmd)

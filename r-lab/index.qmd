@@ -1,0 +1,9 @@
+---
+title: "R Lab"
+---
+
+Reproducible environmental data analysis, statistics, visualisation, and modelling in R.
+
+## R Lab
+
+- [Overdispersion in environmental count data](overdispersion-count-data.qmd)

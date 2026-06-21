@@ -1,0 +1,27 @@
+---
+title: "Sultan Ashibekov"
+---
+
+## Environmental systems, ecosystem restoration, climate-health, and nature-based solutions
+
+I write about ecosystem restoration, climate-health risk, nature finance, circular industry transitions, and environmental data analysis — with a focus on Central Asia and emerging markets.
+
+### Selected work
+
+- Ecosystem restoration and nature-based solutions
+- Climate-health and environmental risk
+- Nature finance and carbon projects
+- Circular economy and cleaner industry
+- R statistics for environmental analysis
+
+### Recent writing
+
+- [Tree planting is not ecosystem restoration](essays/tree-planting-is-not-restoration.qmd)
+- [Aral Sea afforestation: restoration success or ecological gamble?](analysis/aral-sea-afforestation.qmd)
+- [Overdispersion in environmental count data](r-lab/overdispersion-count-data.qmd)
+
+### Contact
+
+Email: s.ashibekov@gmail.com  
+LinkedIn: https://www.linkedin.com/in/sultan-ashibekov/  
+GitHub: https://github.com/Sultan-environmentalist

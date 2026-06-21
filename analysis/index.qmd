@@ -1,0 +1,9 @@
+---
+title: "Analysis"
+---
+
+Evidence-based analytical articles on environmental systems, restoration, climate-health, and policy.
+
+## Analysis
+
+- [Aral Sea afforestation: restoration success or ecological gamble?](aral-sea-afforestation.qmd)
